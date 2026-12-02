@@ -1,0 +1,10 @@
+.env
+data/input/*
+!data/input/.gitkeep
+data/labels/*
+!data/labels/.gitkeep
+data/hdfs/
+service/target/
+.idea/
+.vscode/
+*.iml
